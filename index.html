@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeastFitness</title>
+    <link rel="stylesheet" href="fitness.css">
+</head>
+        <h1>Welcome to BeastFitness!🦾</h1>
+<body>
+   
+
+    <div class="container">
+        <div class="card"></div>
+            <div class="title">
+                <h2>Track Your Workouts and Progress</h2>
+            </div>
+            <div class="scoreboard"></div>
+            <div class="score"></div>
+            <span class="label">Total Workouts:</span>
+            <span class="value" onclick="increase()">0</span>
+    </div>
+    <div class="choices">
+        <button class="workoutBtn">Log Workout</button>
+        <span class="icon">🏋️‍♂️</span>
+    </div>
+    <div class="option">Which DAY??</div>
+    <div class="weekdays-container">
+        <button class="weekday-btn" data-day="Monday">Mon</button>
+        <button class="weekday-btn" data-day="Tuesday">Tue</button>
+        <button class="weekday-btn" data-day="Wednesday">Wed</button>
+        <button class="weekday-btn" data-day="Thursday">Thu</button>
+        <button class="weekday-btn" data-day="Friday">Fri</button>
+        <button class="weekday-btn" data-day="Saturday">Sat</button>
+        <button class="weekday-btn" data-day="Sunday">Sun</button>
+    </div>
+    <div class="card">
+        <div class="title">
+            <h2>---Workout Details---</h2>
+        </div>
+        <div class="workout-details"></div>
+    </div>
+    <div class="selected-day">
+        <h3>You can add your workout-details</h3>
+        <p class="day-info">No day selected</p>
+
+    </div>
+    <nav class="navbar">
+    <div class="logo">FITNESS</div>
+
+    <ul class="nav-links" id="navLinks">
+       
+        <a href="home.html">Home</a>
+        <li><a href="#">Programs</a></li>
+        <li><a href="#">Trainers</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+<h5>Beast Fitness co.ltd.@2025 </h5>
+
+
+</body>
+<script src="fitness.js"></script>
+</html>
